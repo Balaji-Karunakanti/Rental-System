@@ -45,4 +45,17 @@ public class Rental {
     public int getRentalId() {
         return rentalId;
     }
+
+    @Override
+    public String toString() {
+        return "Rental{" +
+                "rentalId=" + rentalId +
+                ", customer=" + customer +
+                ", vehicle=" + vehicle +
+                ", rentalDays=" + rentalDays +
+                ", distanceTravelled=" + distanceTravelled +
+                ", totalFare=" + totalFare +
+                ", active=" + active +
+                '}';
+    }
 }
